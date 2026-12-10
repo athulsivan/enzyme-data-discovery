@@ -1,0 +1,17 @@
+EntryID	Organism	UniprotID	ECNumber	Enzymename	EnzymeType	Substrate	Product	pH	Temperature	PubMedID	parameter.type	parameter.associatedSpecies	parameter.startValue	parameter.endValue	parameter.standardDeviation	parameter.unit
+1001	Saccharomyces cerevisiae	P00330	1.1.1.1	alcohol dehydrogenase	wildtype	Ethanol;NAD+	Acetaldehyde;NADH;H+	7.0	25	111	kcat		340			s^(-1)
+1001	Saccharomyces cerevisiae	P00330	1.1.1.1	alcohol dehydrogenase	wildtype	Ethanol;NAD+	Acetaldehyde;NADH;H+	7.0	25	111	Km	Ethanol	17		2	mM
+1002	Saccharomyces cerevisiae	P00330	1.1.1.1	alcohol dehydrogenase	wildtype	Ethanol;NAD+	Acetaldehyde;NADH;H+	8.0	30	222	kcat		1200			min^(-1)
+1002	Saccharomyces cerevisiae	P00330	1.1.1.1	alcohol dehydrogenase	wildtype	Ethanol;NAD+	Acetaldehyde;NADH;H+	8.0	30	222	Km	NAD+	110			µM
+1003	Escherichia coli		1.1.1.1	alcohol dehydrogenase	wildtype	Ethanol;NAD+	Acetaldehyde;NADH;H+	7.5	25	333	kcat		50			s^(-1)
+1004	Saccharomyces cerevisiae	P00330 P00331	1.1.1.1	alcohol dehydrogenase	wildtype	Ethanol;NAD+	Acetaldehyde;NADH;H+	7.0	25	444	kcat		90			s^(-1)
+1005	Homo sapiens	P07327	1.1.1.1	alcohol dehydrogenase 1A	mutant H51Q	Ethanol;NAD+	Acetaldehyde;NADH;H+	7.5	25	555	kcat		3			s^(-1)
+1006	Equus caballus	P00327	1.1.1.1	alcohol dehydrogenase E	wildtype	Ethanol;NAD+	Acetaldehyde;NADH;H+		25	666	kcat		2	4		s^(-1)
+1006	Equus caballus	P00327	1.1.1.1	alcohol dehydrogenase E	wildtype	Ethanol;NAD+	Acetaldehyde;NADH;H+		25	666	Km	Ethanol	0.4			mg/ml
+1006	Equus caballus	P00327	1.1.1.1	alcohol dehydrogenase E	wildtype	Ethanol;NAD+	Acetaldehyde;NADH;H+		25	666	Vmax		12			µmol/min/mg
+1007	Equus caballus	P00327	1.1.1.1	alcohol dehydrogenase E	wildtype	Ethanol;NAD+	Acetaldehyde;NADH;H+	7.0	25		kcat		-1			s^(-1)
+1007	Equus caballus	P00327	1.1.1.1	alcohol dehydrogenase E	wildtype	Ethanol;NAD+	Acetaldehyde;NADH;H+	7.0	25		Km		0.5			mM
+1008	Zymomonas mobilis	A0A000ZZZ9	1.1.1.1	alcohol dehydrogenase	wildtype	Ethanol;NAD+	Acetaldehyde;NADH;H+	6.5		777	kcat		800			s^(-1)
+1009	Saccharomyces cerevisiae	P00330	1.1.1.1	alcohol dehydrogenase	wildtype	Ethanol;NAD+	Acetaldehyde;NADH;H+	7.0	25	111	kcat		340			s^(-1)
+1009	Saccharomyces cerevisiae	P00330	1.1.1.1	alcohol dehydrogenase	wildtype	Ethanol;NAD+	Acetaldehyde;NADH;H+	7.0	25	111	kcat		340			s^(-1)
+1010	Homo sapiens	P00330	1.1.1.1	alcohol dehydrogenase	wildtype	Ethanol;NAD+	Acetaldehyde;NADH;H+	7.0	25	888	kcat		10			s^(-1)

@@ -1,0 +1,33 @@
+# Pilot configuration: wild-type alcohol dehydrogenases (EC 1.1.1.1).
+# Every run records this file's contents in the provenance log, so changing a
+# value here is a traceable change to the dataset.
+
+run_name: pilot_ec_1_1_1_1
+
+paths:
+  raw: data/raw            # cached API responses (ignored by Git)
+  interim: data/interim    # parsed, un-curated tables
+  processed: data/processed  # curated tables + rejected records
+  reports: reports
+
+http:
+  user_agent: "enzyme-discovery/0.1 (portfolio research project)"
+  timeout_s: 60
+  min_interval_s: 1.0      # polite delay between live requests to one host
+  max_retries: 3
+
+sabio_rk:
+  # Lucene-style query understood by the SABIO-RK REST API.
+  query: 'ECNumber:"1.1.1.1" AND EnzymeType:"wildtype"'
+  parameter_types: [kcat, Km]
+
+uniprot:
+  # Only accessions referenced by SABIO-RK are fetched; we never assign a
+  # sequence from an EC number alone.
+  fields: [accession, id, protein_name, organism_name, organism_id, ec, sequence, length]
+  batch_size: 100
+
+curation:
+  require_temperature: true
+  require_ph: true
+  # Unit spellings are matched after whitespace/case normalisation.
